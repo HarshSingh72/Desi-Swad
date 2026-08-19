@@ -1,0 +1,1693 @@
+/* ==========================================================================
+   DESI SWAD - PREMIUM E-COMMERCE STYLING & VILLAGE HERITAGE THEME
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Announcement Bar
+   -------------------------------------------------------------------------- */
+.announcement-bar {
+  background: linear-gradient(90deg, #18361e 0%, #255832 50%, #18361e 100%);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  letter-spacing: 0.02em;
+  border-bottom: 2px solid #d4a34b;
+}
+
+.announcement-bar a {
+  color: #fde68a;
+  text-decoration: underline;
+  margin-left: 0.6rem;
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   2. Main Header & 3-Dot Navigation Menu
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background: rgba(255, 253, 248, 0.98);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1.5px solid var(--border-light);
+  box-shadow: 0 4px 20px rgba(36, 21, 11, 0.06);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 84px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+}
+
+.brand-emblem {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #d69824 0%, #9c670f 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.45rem;
+  box-shadow: 0 4px 14px rgba(164, 109, 15, 0.35);
+  border: 2.5px solid #ffffff;
+}
+
+.brand-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--dark-walnut);
+  line-height: 1.1;
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--forest-green);
+}
+
+.header-action-group {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.menu-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #ffffff;
+  border: 1.5px solid var(--border-gold);
+  color: var(--dark-walnut);
+  font-weight: 800;
+  font-size: 0.92rem;
+  padding: 0.55rem 1.3rem;
+  border-radius: 50px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s ease;
+}
+
+.menu-trigger-btn:hover {
+  background: var(--primary-gold-subtle);
+  border-color: var(--primary-gold);
+  color: var(--primary-gold-dark);
+  transform: translateY(-2px);
+}
+
+.menu-dots-icon {
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  line-height: 1;
+  color: var(--primary-gold-dark);
+}
+
+.cart-btn-header {
+  position: relative;
+  background: var(--primary-gold-subtle);
+  border: 1.5px solid var(--border-gold);
+  color: var(--dark-walnut);
+  font-weight: 800;
+  font-size: 0.92rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.cart-btn-header:hover {
+  background: var(--primary-gold);
+  color: #ffffff;
+  border-color: var(--primary-gold);
+}
+
+.cart-badge {
+  background: var(--terracotta);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.15rem 0.55rem;
+  border-radius: 50px;
+  line-height: 1;
+}
+
+/* --------------------------------------------------------------------------
+   3. Offcanvas Navigation Drawer (3-Dots Menu)
+   -------------------------------------------------------------------------- */
+.nav-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(36, 21, 11, 0.65);
+  backdrop-filter: blur(6px);
+  z-index: 1060;
+  animation: fadeIn 0.25s ease;
+}
+
+.nav-drawer-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(390px, 92vw);
+  background: #ffffff;
+  z-index: 1070;
+  box-shadow: -10px 0 35px rgba(36, 21, 11, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border-left: 3px solid var(--primary-gold);
+}
+
+.nav-drawer-header {
+  padding: 1.3rem 1.5rem;
+  background: var(--village-surface);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-drawer-body {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.nav-drawer-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-drawer-item {
+  border-bottom: 1px solid #f1e7d8;
+}
+
+.nav-drawer-link {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 0.5rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--dark-walnut);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.nav-drawer-link i {
+  color: var(--primary-gold-dark);
+  font-size: 1.15rem;
+  width: 24px;
+}
+
+.nav-drawer-link:hover {
+  background: var(--primary-gold-subtle);
+  color: var(--primary-gold-dark);
+  padding-left: 0.85rem;
+}
+
+.nav-drawer-footer {
+  padding: 1.2rem 1.5rem;
+  background: var(--village-surface);
+  border-top: 1px solid var(--border-light);
+}
+
+/* --------------------------------------------------------------------------
+   4. Hero Section (Village Warmth & Crisp Alignment)
+   -------------------------------------------------------------------------- */
+.hero-section {
+  position: relative;
+  padding: 4.5rem 0 5.5rem;
+  background: linear-gradient(135deg, #fdfaf3 0%, #f7eedb 100%);
+  border-bottom: 1.5px solid var(--border-light);
+  overflow: hidden;
+}
+
+.hero-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1.2rem;
+  background: var(--primary-gold-subtle);
+  border: 1.5px solid var(--border-gold);
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--primary-gold-dark);
+  margin-bottom: 1.25rem;
+  box-shadow: 0 2px 8px rgba(194, 136, 31, 0.12);
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 4.2vw, 3.8rem);
+  font-weight: 900;
+  color: var(--dark-walnut) !important;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.025em;
+}
+
+.hero-title span {
+  color: var(--forest-green);
+  display: block;
+  font-style: italic;
+}
+
+.hero-description {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 540px;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.2rem;
+}
+
+.hero-trust-strip {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1.5px dashed var(--border-gold);
+}
+
+.trust-item-mini {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.trust-item-mini i {
+  font-size: 1.35rem;
+  color: var(--primary-gold);
+}
+
+.trust-item-mini span {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  line-height: 1.2;
+}
+
+.trust-item-mini small {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Hero Visual Card */
+.hero-visual-card {
+  position: relative;
+  padding: 1rem;
+}
+
+.hero-img-wrapper {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(66, 41, 25, 0.18);
+  border: 5px solid #ffffff;
+  background: #ffffff;
+}
+
+.hero-main-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.hero-img-wrapper:hover .hero-main-img {
+  transform: scale(1.03);
+}
+
+.hero-floating-badge {
+  position: absolute;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  padding: 0.75rem 1.15rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(66, 41, 25, 0.16);
+  border: 1.5px solid var(--border-gold);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.hero-floating-badge.badge-top-left {
+  top: 1.8rem;
+  left: -0.5rem;
+}
+
+.hero-floating-badge.badge-bottom-right {
+  bottom: 2rem;
+  right: -0.5rem;
+}
+
+.badge-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary-gold-subtle);
+  color: var(--primary-gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.badge-text-box strong {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--dark-walnut);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.badge-text-box small {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   5. Trust Highlights Cards
+   -------------------------------------------------------------------------- */
+.trust-section {
+  padding: 3.8rem 0;
+  background: #ffffff;
+  border-bottom: 1.5px solid var(--border-light);
+}
+
+.trust-card-premium {
+  background: var(--village-surface);
+  border: 1.5px solid var(--border-light);
+  border-radius: 20px;
+  padding: 1.8rem 1.5rem;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.trust-card-premium:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  background: #ffffff;
+  border-color: var(--border-gold);
+}
+
+.trust-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--primary-gold-subtle);
+  color: var(--primary-gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.1rem;
+}
+
+.trust-card-premium h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-bottom: 0.25rem;
+}
+
+.trust-card-premium .trust-subtitle {
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--forest-green);
+  margin-bottom: 0.65rem;
+  display: block;
+}
+
+.trust-card-premium p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   6. Product Storefront Cards (Clean Fit & Crisp Badges)
+   -------------------------------------------------------------------------- */
+.shop-section {
+  padding: 5.5rem 0;
+  background: var(--village-bg);
+}
+
+.filter-pill-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.8rem;
+}
+
+.filter-pill {
+  padding: 0.6rem 1.4rem;
+  border-radius: 50px;
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-pill:hover {
+  border-color: var(--primary-gold);
+  color: var(--primary-gold-dark);
+}
+
+.filter-pill.active {
+  background: var(--dark-walnut);
+  color: #ffffff;
+  border-color: var(--dark-walnut);
+  box-shadow: 0 4px 14px rgba(36, 21, 11, 0.28);
+}
+
+.product-card-modern {
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card-modern:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-gold);
+}
+
+.product-card-top {
+  position: relative;
+  height: 240px;
+  background: #fbf6ec;
+  border-bottom: 1px solid var(--border-light);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.4s ease;
+}
+
+.product-card-modern:hover .product-img {
+  transform: scale(1.04);
+}
+
+.product-badge-corner {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 10;
+  background: var(--terracotta);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.8rem;
+  border-radius: 50px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.product-discount-pill {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  background: var(--forest-green);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.35rem 0.75rem;
+  border-radius: 50px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.product-body-content {
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--primary-gold-dark);
+  font-weight: 800;
+}
+
+.product-rating-row .stars {
+  color: #d69824;
+  font-size: 0.95rem;
+}
+
+.product-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-bottom: 0.4rem;
+  line-height: 1.25;
+}
+
+.product-size-tag {
+  display: inline-block;
+  background: var(--primary-gold-subtle);
+  color: var(--primary-gold-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  margin-bottom: 0.85rem;
+  width: fit-content;
+  border: 1px solid var(--border-gold);
+}
+
+.product-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 1.1rem;
+  flex-grow: 1;
+}
+
+.product-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem 0;
+}
+
+.product-features-list li {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.product-features-list li i {
+  color: var(--forest-green);
+  font-size: 0.9rem;
+}
+
+.product-price-box {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.current-price {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  font-family: var(--font-sans);
+}
+
+.original-price {
+  font-size: 0.98rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.stock-indicator {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--forest-green);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.stock-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2ea043;
+}
+
+.product-btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+/* --------------------------------------------------------------------------
+   7. Vedic Bilona 6-Step Visual Journey (100% Crisp Visibility Fix)
+   -------------------------------------------------------------------------- */
+.process-section {
+  padding: 5.5rem 0;
+  background: linear-gradient(180deg, #f7eedb 0%, var(--village-bg) 100%);
+  border-top: 1.5px solid var(--border-light);
+  border-bottom: 1.5px solid var(--border-light);
+}
+
+.process-section .section-title {
+  color: #24150b !important;
+}
+
+.process-section .section-subtitle {
+  color: #583d2c !important;
+}
+
+.process-step-card {
+  background: #ffffff !important;
+  border: 1.5px solid var(--border-light);
+  border-radius: 22px;
+  padding: 2rem 1.6rem;
+  height: 100%;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.process-step-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--border-gold);
+  box-shadow: var(--shadow-md);
+}
+
+.step-number-tag {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--primary-gold-dark);
+  background: var(--primary-gold-subtle);
+  padding: 0.2rem 0.65rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-gold);
+}
+
+.step-icon-wrapper {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--primary-gold-subtle) 0%, #f7dfae 100%);
+  color: var(--primary-gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--border-gold);
+}
+
+.process-step-card h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--dark-walnut) !important;
+  margin-bottom: 0.25rem;
+}
+
+.process-step-card .step-tagline {
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--forest-green);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.process-step-card p {
+  font-size: 0.92rem;
+  color: var(--text-secondary) !important;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   8. Comparison Matrix Table
+   -------------------------------------------------------------------------- */
+.comparison-section {
+  padding: 5.5rem 0;
+  background: #ffffff;
+}
+
+.table-comparison-wrapper {
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.comparison-table {
+  margin: 0;
+}
+
+.comparison-table th {
+  padding: 1.4rem 1.2rem;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 1.05rem;
+  vertical-align: middle;
+  border-bottom: 2px solid var(--border-light);
+}
+
+.comparison-table th.brand-col-header {
+  background: var(--dark-walnut);
+  color: #ffffff;
+  position: relative;
+}
+
+.comparison-table th.brand-col-header .crown-icon {
+  color: #fce38a;
+  margin-right: 0.4rem;
+}
+
+.comparison-table td {
+  padding: 1.2rem 1.2rem;
+  font-size: 0.95rem;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-secondary);
+}
+
+.comparison-table td.brand-col-body {
+  background: var(--primary-gold-subtle);
+  color: var(--dark-walnut);
+  font-weight: 800;
+}
+
+/* --------------------------------------------------------------------------
+   9. Health & Ayurvedic Benefits
+   -------------------------------------------------------------------------- */
+.benefits-section {
+  padding: 5.5rem 0;
+  background: var(--village-bg);
+}
+
+.benefit-card-box {
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  border-radius: 20px;
+  padding: 1.9rem 1.5rem;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.benefit-card-box:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--forest-green);
+}
+
+.benefit-icon-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--forest-green-subtle);
+  color: var(--forest-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.benefit-card-box h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-bottom: 0.6rem;
+}
+
+.benefit-card-box p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   10. Purity & NABL Lab Test Section
+   -------------------------------------------------------------------------- */
+.purity-section {
+  padding: 5.5rem 0;
+  background: linear-gradient(135deg, #18361e 0%, #255832 100%);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.purity-section .section-title,
+.purity-section .section-subtitle {
+  color: #fffaf0 !important;
+}
+
+.lab-metric-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(245, 207, 122, 0.35);
+  border-radius: 18px;
+  padding: 1.5rem 1.3rem;
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+.lab-metric-card:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #f5cf7a;
+  transform: translateY(-3px);
+}
+
+.lab-metric-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fce38a;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+.lab-metric-value {
+  font-size: 1.45rem;
+  font-weight: 800;
+  font-family: var(--font-sans);
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.lab-metric-status {
+  display: inline-block;
+  background: rgba(46, 160, 67, 0.35);
+  color: #62f281;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+  letter-spacing: 0.05em;
+}
+
+/* --------------------------------------------------------------------------
+   11. Village & Kitchen Gallery Grid
+   -------------------------------------------------------------------------- */
+.gallery-card-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid #ffffff;
+  background: #f0e6d4;
+  height: 250px;
+  cursor: pointer;
+}
+
+.gallery-card-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.gallery-card-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-overlay-badge {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2.2rem 1.2rem 1rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(36, 21, 11, 0.88) 100%);
+  color: #ffffff;
+}
+
+.gallery-overlay-badge .cat-pill {
+  background: #d69824;
+  color: #24150b;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.3rem;
+}
+
+.gallery-overlay-badge strong {
+  font-size: 0.95rem;
+  display: block;
+  line-height: 1.2;
+}
+
+/* --------------------------------------------------------------------------
+   12. Culinary Showcase & Recipes
+   -------------------------------------------------------------------------- */
+.culinary-section {
+  padding: 5.5rem 0;
+  background: var(--village-bg-alt);
+}
+
+.culinary-hero-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 4px solid #ffffff;
+  height: 100%;
+  min-height: 420px;
+}
+
+.culinary-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.culinary-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2.5rem 2rem 1.8rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(26, 15, 8, 0.9) 100%);
+  color: #ffffff;
+}
+
+.recipe-item-card {
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  border-radius: 18px;
+  padding: 1.4rem;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.recipe-item-card:hover {
+  border-color: var(--border-gold);
+  transform: translateX(5px);
+  box-shadow: var(--shadow-md);
+}
+
+.recipe-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.recipe-item-card h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-bottom: 0.3rem;
+}
+
+.recipe-meta-row {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   13. Customer Reviews Section
+   -------------------------------------------------------------------------- */
+.reviews-section {
+  padding: 5.5rem 0;
+  background: #ffffff;
+}
+
+.review-card-modern {
+  background: var(--village-surface);
+  border: 1.5px solid var(--border-light);
+  border-radius: 22px;
+  padding: 1.8rem 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.review-card-modern:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-gold);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.review-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-gold);
+}
+
+.reviewer-name {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  line-height: 1.2;
+}
+
+.reviewer-location {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--forest-green);
+  font-size: 0.75rem;
+  font-weight: 800;
+  margin-left: auto;
+}
+
+.review-body {
+  flex-grow: 1;
+}
+
+.review-stars {
+  color: #d69824;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.review-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-bottom: 0.5rem;
+}
+
+.review-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.review-purchased-tag {
+  font-size: 0.78rem;
+  color: var(--primary-gold-dark);
+  font-weight: 700;
+  margin-top: 1rem;
+  padding-top: 0.65rem;
+  border-top: 1.5px dashed var(--border-light);
+}
+
+/* --------------------------------------------------------------------------
+   14. Pincode Checker
+   -------------------------------------------------------------------------- */
+.pincode-card-widget {
+  background: #ffffff;
+  border: 1.5px solid var(--border-gold);
+  border-radius: 22px;
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.pincode-input-group {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.pincode-input {
+  flex-grow: 1;
+  padding: 0.8rem 1.3rem;
+  border-radius: 50px;
+  border: 1.5px solid var(--border-light);
+  font-size: 0.98rem;
+  transition: border-color 0.2s ease;
+}
+
+.pincode-input:focus {
+  border-color: var(--primary-gold);
+}
+
+/* --------------------------------------------------------------------------
+   15. Village Story & Google Map
+   -------------------------------------------------------------------------- */
+.story-section {
+  padding: 5.5rem 0;
+  background: var(--village-bg);
+  border-top: 1.5px solid var(--border-light);
+}
+
+.village-map-card {
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.village-map-frame {
+  width: 100%;
+  height: 380px;
+  border: 0;
+}
+
+.contact-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0 0;
+}
+
+.contact-info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 1.1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.contact-info-list li i {
+  color: var(--primary-gold);
+  font-size: 1.25rem;
+  margin-top: 0.15rem;
+}
+
+/* --------------------------------------------------------------------------
+   16. FAQ Section
+   -------------------------------------------------------------------------- */
+.faq-section {
+  padding: 5.5rem 0;
+  background: #ffffff;
+}
+
+.faq-accordion .accordion-item {
+  background: var(--village-surface);
+  border: 1.5px solid var(--border-light);
+  border-radius: 16px !important;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.faq-accordion .accordion-button {
+  background: var(--village-surface);
+  color: var(--dark-walnut);
+  font-weight: 800;
+  font-size: 1.05rem;
+  padding: 1.25rem 1.5rem;
+  box-shadow: none;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+  background: var(--primary-gold-subtle);
+  color: var(--primary-gold-dark);
+}
+
+.faq-accordion .accordion-body {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  padding: 1.1rem 1.5rem 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   17. Site Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background: var(--dark-walnut);
+  color: #e5dacd;
+  padding: 4.5rem 0 1.8rem;
+  border-top: 4px solid var(--primary-gold);
+}
+
+.footer-brand-title {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+.footer-tagline {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #f5cf7a;
+  margin-bottom: 1.2rem;
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f5cf7a;
+  margin-bottom: 1.2rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.65rem;
+}
+
+.footer-links a {
+  color: #d2c1b2;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: #f5cf7a;
+  padding-left: 5px;
+}
+
+.footer-bottom-bar {
+  border-top: 1px solid rgba(245, 207, 122, 0.2);
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #a89482;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   18. Slide-Over Cart Drawer & Modals
+   -------------------------------------------------------------------------- */
+.cart-backdrop,
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(36, 21, 11, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.cart-drawer-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(440px, 100%);
+  background: #ffffff;
+  z-index: 1060;
+  box-shadow: -10px 0 35px rgba(36, 21, 11, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border-left: 3px solid var(--primary-gold);
+}
+
+.cart-header-top {
+  padding: 1.3rem 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--village-surface);
+}
+
+.cart-header-top h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin: 0;
+}
+
+.close-btn-round {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid var(--border-light);
+  color: var(--dark-walnut);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.close-btn-round:hover {
+  background: var(--terracotta);
+  color: #ffffff;
+  border-color: var(--terracotta);
+}
+
+.free-shipping-tracker {
+  background: var(--primary-gold-subtle);
+  border-bottom: 1px solid var(--border-gold);
+  padding: 0.85rem 1.5rem;
+  font-size: 0.85rem;
+}
+
+.free-shipping-progress {
+  height: 7px;
+  background: #e6d3b3;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 0.45rem;
+}
+
+.free-shipping-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--forest-green), #2ea043);
+  transition: width 0.3s ease;
+}
+
+.cart-items-scrollable {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1.3rem 1.5rem;
+}
+
+.cart-item-row {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cart-item-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #fdf8ee;
+  border: 1px solid var(--border-light);
+}
+
+.cart-item-details {
+  flex-grow: 1;
+}
+
+.cart-item-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  line-height: 1.2;
+  margin-bottom: 0.2rem;
+}
+
+.cart-item-size {
+  font-size: 0.78rem;
+  color: var(--forest-green);
+  font-weight: 800;
+}
+
+.cart-item-price {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  margin-top: 0.35rem;
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--border-light);
+  border-radius: 50px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.qty-btn {
+  padding: 0.25rem 0.65rem;
+  background: none;
+  color: var(--dark-walnut);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.qty-btn:hover {
+  background: var(--primary-gold-subtle);
+}
+
+.qty-display {
+  padding: 0 0.55rem;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.cart-footer-bottom {
+  padding: 1.3rem 1.5rem;
+  background: var(--village-surface);
+  border-top: 1px solid var(--border-light);
+}
+
+.coupon-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.coupon-input {
+  flex-grow: 1;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-light);
+  font-size: 0.88rem;
+  text-transform: uppercase;
+}
+
+.cart-summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.45rem;
+}
+
+.cart-summary-line.grand-total {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--dark-walnut);
+  border-top: 1.5px dashed var(--border-gold);
+  padding-top: 0.65rem;
+  margin-top: 0.65rem;
+}
+
+/* --------------------------------------------------------------------------
+   19. Floating Action Widgets
+   -------------------------------------------------------------------------- */
+.floating-actions-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1040;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.float-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  box-shadow: 0 8px 25px rgba(36, 21, 11, 0.25);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.float-btn:hover {
+  transform: translateY(-4px) scale(1.06);
+}
+
+.float-whatsapp {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.float-cart {
+  background: var(--dark-walnut);
+  color: #ffffff;
+  border: 2.5px solid var(--primary-gold);
+}
+
+.float-cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: var(--terracotta);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   20. Checkout Modal Panel
+   -------------------------------------------------------------------------- */
+.checkout-modal-panel {
+  background: #ffffff;
+  border-radius: 24px;
+  width: min(880px, 96vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 60px rgba(36, 21, 11, 0.35);
+  border: 2px solid var(--border-gold);
+}
+
+.payment-method-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin: 1.2rem 0;
+}
+
+.payment-card-opt {
+  border: 1.5px solid var(--border-light);
+  border-radius: 14px;
+  padding: 1.1rem 0.85rem;
+  text-align: center;
+  cursor: pointer;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.payment-card-opt.selected {
+  border-color: var(--primary-gold);
+  background: var(--primary-gold-subtle);
+}
+
+.upi-qr-box {
+  background: #ffffff;
+  border: 2px dashed var(--border-gold);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   21. Animations & Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-visual-card {
+    margin-top: 2rem;
+  }
+  .hero-main-img {
+    height: 380px;
+  }
+  .hero-floating-badge.badge-top-left {
+    left: 0.5rem;
+  }
+  .hero-floating-badge.badge-bottom-right {
+    right: 0.5rem;
+  }
+  .payment-method-selector {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .brand-name {
+    font-size: 1.2rem;
+  }
+  .hero-title {
+    font-size: 2.1rem;
+  }
+  .hero-main-img {
+    height: 300px;
+  }
+  .product-btn-group {
+    grid-template-columns: 1fr;
+  }
+}
